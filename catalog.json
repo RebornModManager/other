@@ -1,12 +1,12 @@
 {
     "schema":  1,
-    "generated":  "2026-11-23T22:06:08+01:00",
+    "generated":  "2026-11-30T19:12:39+01:00",
     "repo":  "RebornModManager/other",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/other/releases/download/mods/icons.zip",
-                  "size":  1002338,
-                  "sha256":  "deb6ce10ca6a3168ef139fca1bd75241d5fa7f33cc6b2dc7561f5097fee061aa"
+                  "size":  1006288,
+                  "sha256":  "9236f8f890470ee534909d42c9bbfc8fed9272b3886d1a13f9f76c5c1c6b4bad"
               },
     "mods":  [
                  {
@@ -353,6 +353,31 @@
                                },
                      "source_sha256":  "0b21a46a5745eaa02780f6f082f85d63c3d40269598805899d7128340e5d6563",
                      "updated":  "2026-11-23"
+                 },
+                 {
+                     "id":  "TinyTrees",
+                     "kind":  "ui",
+                     "name":  "Tiny Trees",
+                     "description":  "Shrinks the map trees to 40% of their size: still trees, just small, for a clearer view of the battlefield. Visual only: tree collision, pathing and vision are unchanged",
+                     "category":  "UI",
+                     "type":  "World",
+                     "group":  "",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2026-11-30",
+                     "patch":  false,
+                     "psd1":  "mods/TinyTrees/TinyTrees.psd1",
+                     "icon":  "mods/TinyTrees/icon.png",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "TinyTrees.zip",
+                                               "url":  "https://github.com/RebornModManager/other/releases/download/mods/TinyTrees.zip",
+                                               "size":  1988308,
+                                               "sha256":  "793539a8c1d127b0013c008086f4b1a08de9e24240e8fb6a98528828323e5617"
+                                           }
+                               },
+                     "source_sha256":  "7e6f20ec1939efb1c2f84153de74d582c0de5a8f27357c46433451c1781ec049",
+                     "updated":  "2026-11-30"
                  },
                  {
                      "id":  "TowerRangeRings",
