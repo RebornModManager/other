@@ -1,6 +1,6 @@
 ﻿@{
     Name        = 'Tiny Trees'
-    Description = 'Shrinks the map trees to 40% of their size: still trees, just small, for a clearer view of the battlefield. Visual only: tree collision, pathing and vision are unchanged'
+    Description = 'Shrinks the map trees to 40% of their size: still trees, just small, for a clearer view of the battlefield.'
     Type        = 'World'
     Category    = 'UI'
     Group       = ''
