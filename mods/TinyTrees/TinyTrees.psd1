@@ -4,6 +4,5 @@
     Type        = 'World'
     Category    = 'UI'
     Group       = ''
-    Badge       = 'test'
     Added       = '2026-11-30'
 }

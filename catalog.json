@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-11-30T21:05:17+01:00",
+    "generated":  "2026-12-20T22:50:30+01:00",
     "repo":  "RebornModManager/other",
     "icons":  {
                   "asset":  "icons.zip",
@@ -362,7 +362,7 @@
                      "category":  "UI",
                      "type":  "World",
                      "group":  "",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2026-11-30",
                      "patch":  false,
