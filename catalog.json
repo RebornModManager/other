@@ -1,114 +1,14 @@
 {
     "schema":  1,
-    "generated":  "2026-12-20T22:50:30+01:00",
+    "generated":  "2026-12-21T22:13:37+01:00",
     "repo":  "RebornModManager/other",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/other/releases/download/mods/icons.zip",
-                  "size":  1006288,
-                  "sha256":  "9236f8f890470ee534909d42c9bbfc8fed9272b3886d1a13f9f76c5c1c6b4bad"
+                  "size":  983137,
+                  "sha256":  "7f1dc3ef752e075de6aa0ff28f1c519ca502ec5cc610cdd951cb1df58d2310e8"
               },
     "mods":  [
-                 {
-                     "id":  "KillEffectAcme",
-                     "kind":  "ui",
-                     "name":  "Kill Effect - Acme",
-                     "description":  "Replaces the kill effect.",
-                     "category":  "UI",
-                     "type":  "Kill Effect",
-                     "group":  "killeffects",
-                     "badge":  "",
-                     "tested":  "true",
-                     "added":  "2026-10-20",
-                     "patch":  false,
-                     "psd1":  "mods/KillEffectAcme/KillEffectAcme.psd1",
-                     "icon":  "mods/KillEffectAcme/icon.dds",
-                     "files":  {
-                                   "zip":  {
-                                               "asset":  "KillEffectAcme.zip",
-                                               "url":  "https://github.com/RebornModManager/other/releases/download/mods/KillEffectAcme.zip",
-                                               "size":  7109192,
-                                               "sha256":  "29389536c8a1a7e6da3b4f8367555c39042e95cbf4e8fe000fe1afc636e8c19f"
-                                           }
-                               },
-                     "source_sha256":  "0c8b080ffd83480bbde34dd9845fef5327a7f7aa466f46cd7d8d06de0eb6dfde",
-                     "updated":  "2026-11-23"
-                 },
-                 {
-                     "id":  "KillEffectDemonhand",
-                     "kind":  "ui",
-                     "name":  "Kill Effect - Demon Hand",
-                     "description":  "Replaces the kill effect.",
-                     "category":  "UI",
-                     "type":  "Kill Effect",
-                     "group":  "killeffects",
-                     "badge":  "",
-                     "tested":  "true",
-                     "added":  "2026-10-20",
-                     "patch":  false,
-                     "psd1":  "mods/KillEffectDemonhand/KillEffectDemonhand.psd1",
-                     "icon":  "mods/KillEffectDemonhand/icon.dds",
-                     "files":  {
-                                   "zip":  {
-                                               "asset":  "KillEffectDemonhand.zip",
-                                               "url":  "https://github.com/RebornModManager/other/releases/download/mods/KillEffectDemonhand.zip",
-                                               "size":  2271431,
-                                               "sha256":  "f36fc074246d6c7d337b473a9e8ccdba747141b80be061e762807f4fb892841e"
-                                           }
-                               },
-                     "source_sha256":  "dba83522e8e6696c1f7b01902964144dfe0be01b2651fd08306624bb427a1e2e",
-                     "updated":  "2026-11-23"
-                 },
-                 {
-                     "id":  "KillEffectFist",
-                     "kind":  "ui",
-                     "name":  "Kill Effect - Fist",
-                     "description":  "Replaces the kill effect.",
-                     "category":  "UI",
-                     "type":  "Kill Effect",
-                     "group":  "killeffects",
-                     "badge":  "",
-                     "tested":  "true",
-                     "added":  "2026-10-20",
-                     "patch":  false,
-                     "psd1":  "mods/KillEffectFist/KillEffectFist.psd1",
-                     "icon":  "mods/KillEffectFist/icon.dds",
-                     "files":  {
-                                   "zip":  {
-                                               "asset":  "KillEffectFist.zip",
-                                               "url":  "https://github.com/RebornModManager/other/releases/download/mods/KillEffectFist.zip",
-                                               "size":  419604,
-                                               "sha256":  "d8484cde46ec4fa6a005e6cbe767e551c91035cce323132c4912e63c9f82c759"
-                                           }
-                               },
-                     "source_sha256":  "bc2a68105443b0b92da0f8c2685fa2638db8ffb2e76f22a7cfa9dafa8ddd7f30",
-                     "updated":  "2026-11-23"
-                 },
-                 {
-                     "id":  "KillEffectRip",
-                     "kind":  "ui",
-                     "name":  "Kill Effect - RIP",
-                     "description":  "Replaces the kill effect.",
-                     "category":  "UI",
-                     "type":  "Kill Effect",
-                     "group":  "killeffects",
-                     "badge":  "",
-                     "tested":  "true",
-                     "added":  "2026-10-20",
-                     "patch":  false,
-                     "psd1":  "mods/KillEffectRip/KillEffectRip.psd1",
-                     "icon":  "mods/KillEffectRip/icon.dds",
-                     "files":  {
-                                   "zip":  {
-                                               "asset":  "KillEffectRip.zip",
-                                               "url":  "https://github.com/RebornModManager/other/releases/download/mods/KillEffectRip.zip",
-                                               "size":  4822983,
-                                               "sha256":  "32341eaf606688e01e9726258ff6bd612e55cf7f6657a07a8a6686cc09f32e4c"
-                                           }
-                               },
-                     "source_sha256":  "09c54813e44fb068c95af281408faa5bec2bc1abba26776612a769d211290747",
-                     "updated":  "2026-11-23"
-                 },
                  {
                      "id":  "PlinkoAnimSkip",
                      "kind":  "ui",
