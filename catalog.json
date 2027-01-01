@@ -1,14 +1,79 @@
 {
     "schema":  1,
-    "generated":  "2026-12-21T22:13:37+01:00",
+    "generated":  "2027-01-01T20:57:15+01:00",
     "repo":  "RebornModManager/other",
     "icons":  {
                   "asset":  "icons.zip",
                   "url":  "https://github.com/RebornModManager/other/releases/download/mods/icons.zip",
-                  "size":  983137,
-                  "sha256":  "7f1dc3ef752e075de6aa0ff28f1c519ca502ec5cc610cdd951cb1df58d2310e8"
+                  "size":  1149485,
+                  "sha256":  "2621b2bb233e3e3d0c7835c790a02abf4d119649d6303443575368585daa692d"
               },
     "mods":  [
+                 {
+                     "id":  "HideShopAds",
+                     "kind":  "ui",
+                     "name":  "Hide Shop Ads",
+                     "description":  "Hides the shop ads in the main menu: the large bundle ad, the Reborn Collection and Winter Pack buttons, the Jade BUY button and sale popup, and the ads on the matchmaking screen. The Store button still works.",
+                     "category":  "UI",
+                     "type":  "UI",
+                     "group":  "",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2027-01-01",
+                     "patch":  true,
+                     "psd1":  "mods/HideShopAds/HideShopAds.psd1",
+                     "icon":  "mods/HideShopAds/icon.png",
+                     "files":  {
+
+                               },
+                     "source_sha256":  "eb5b7b5088351a72bd37fac9c44a560c94a9a2427afbe9ea0eb090b66620e621",
+                     "updated":  "2027-01-01"
+                 },
+                 {
+                     "id":  "ModernMenu",
+                     "kind":  "ui",
+                     "name":  "Modern Menu",
+                     "description":  "A cleaner main menu: smaller, dark floating panels with orange highlights for the top and bottom bar, Play screen, friends list, chat, profile, ladder, Battlecup, settings, replays and notifications. Bans and roles sit in one box on the Play screen. Chat and friends list start closed. Goes well with Hide Shop Ads and No News Popup.",
+                     "category":  "UI",
+                     "type":  "UI",
+                     "group":  "",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2027-01-01",
+                     "patch":  false,
+                     "psd1":  "mods/ModernMenu/ModernMenu.psd1",
+                     "icon":  "mods/ModernMenu/icon.png",
+                     "files":  {
+                                   "zip":  {
+                                               "asset":  "ModernMenu.zip",
+                                               "url":  "https://github.com/RebornModManager/other/releases/download/mods/ModernMenu.zip",
+                                               "size":  624045,
+                                               "sha256":  "63cba750af67a84e98b0b4a5a811fad299e5767d2e2231f90e5c4d68ec80ccd1"
+                                           }
+                               },
+                     "source_sha256":  "aa544e38e532a1fd7f7361e13a31b22ae550248e24cd452ba8fbddf3c212167f",
+                     "updated":  "2027-01-01"
+                 },
+                 {
+                     "id":  "NoNewsPopup",
+                     "kind":  "ui",
+                     "name":  "No News Popup",
+                     "description":  "Stops the news page (Message of the Day) from opening by itself when you log in. The News button at the top still opens it.",
+                     "category":  "UI",
+                     "type":  "UI",
+                     "group":  "",
+                     "badge":  "test",
+                     "tested":  "",
+                     "added":  "2027-01-01",
+                     "patch":  true,
+                     "psd1":  "mods/NoNewsPopup/NoNewsPopup.psd1",
+                     "icon":  "mods/NoNewsPopup/icon.png",
+                     "files":  {
+
+                               },
+                     "source_sha256":  "67535e92acf42f9180fb2828b3548a90e5d6a06f4fc949fb3386103056c13741",
+                     "updated":  "2027-01-01"
+                 },
                  {
                      "id":  "PlinkoAnimSkip",
                      "kind":  "ui",
