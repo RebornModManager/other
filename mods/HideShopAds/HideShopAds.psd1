@@ -2,7 +2,6 @@
     Name        = 'Hide Shop Ads'
     Description = 'Hides the shop ads in the main menu: the large bundle ad, the Reborn Collection and Winter Pack buttons, the Jade BUY button and sale popup, and the ads on the matchmaking screen. The Store button still works.'
     Type        = 'UI'
-    Badge       = 'test'
 
     Targets = @(
         @{ Path = 'ui/scripts/fe3/main.lua'; Size = 0 }

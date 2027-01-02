@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2027-01-01T20:57:15+01:00",
+    "generated":  "2027-01-02T01:11:47+01:00",
     "repo":  "RebornModManager/other",
     "icons":  {
                   "asset":  "icons.zip",
@@ -17,7 +17,7 @@
                      "category":  "UI",
                      "type":  "UI",
                      "group":  "",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2027-01-01",
                      "patch":  true,
@@ -26,8 +26,8 @@
                      "files":  {
 
                                },
-                     "source_sha256":  "eb5b7b5088351a72bd37fac9c44a560c94a9a2427afbe9ea0eb090b66620e621",
-                     "updated":  "2027-01-01"
+                     "source_sha256":  "c0d4056ebe2761212a9cb01add98e656f951f0eb45399b5ef8034f0f2fbbd2ce",
+                     "updated":  "2027-01-02"
                  },
                  {
                      "id":  "ModernMenu",
@@ -37,7 +37,7 @@
                      "category":  "UI",
                      "type":  "UI",
                      "group":  "",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2027-01-01",
                      "patch":  false,
@@ -62,7 +62,7 @@
                      "category":  "UI",
                      "type":  "UI",
                      "group":  "",
-                     "badge":  "test",
+                     "badge":  "",
                      "tested":  "",
                      "added":  "2027-01-01",
                      "patch":  true,
@@ -71,8 +71,8 @@
                      "files":  {
 
                                },
-                     "source_sha256":  "67535e92acf42f9180fb2828b3548a90e5d6a06f4fc949fb3386103056c13741",
-                     "updated":  "2027-01-01"
+                     "source_sha256":  "01c9c329b27a8e511eea19aca45cb7b4335f2108980d7f573c4b3344465cea20",
+                     "updated":  "2027-01-02"
                  },
                  {
                      "id":  "PlinkoAnimSkip",
